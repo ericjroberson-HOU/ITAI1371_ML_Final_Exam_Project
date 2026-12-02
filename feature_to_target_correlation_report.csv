@@ -1,0 +1,5 @@
+feature,corr_with_target,abs_corr,mutual_info,signal,redundancy_note,decision
+variance,-0.7273,0.7273,0.3546,strong,,Keep
+skewness,-0.454,0.454,0.2411,strong,,Keep
+curtosis,0.1102,0.1102,0.1066,strong,overlaps with skewness (r=-0.74),Keep: overlaps with skewness (r=-0.74); compare with and without it in the finals
+entropy,-0.0621,0.0621,0.0286,strong,,Keep
