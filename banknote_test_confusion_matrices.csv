@@ -1,0 +1,10 @@
+Model,TN,FP,FN,TP
+Logistic Regression,111,0,0,92
+Decision Tree Classifier,109,2,3,89
+Random Forest Classifier,110,1,1,91
+Gradient Boosting Classifier,110,1,0,92
+K-Nearest Neighbors Classifier,111,0,0,92
+Support Vector Classifier (SVC),111,0,0,92
+Soft Voting (Best 3),111,0,0,92
+Average Probability (Best 3),111,0,0,92
+Bayesian Model Averaging,111,0,0,92

@@ -1,0 +1,19 @@
+Model,Dataset,Accuracy,Precision,Recall,F1Score,ROC_AUC
+Logistic Regression,Validation,0.995049504950495,0.9891304347826086,1.0,0.994535519125683,1.0
+Logistic Regression,Test,1.0,1.0,1.0,1.0,1.0
+Decision Tree Classifier,Validation,0.9801980198019802,0.9578947368421052,1.0,0.978494623655914,0.981981981981982
+Decision Tree Classifier,Test,0.9753694581280788,0.978021978021978,0.967391304347826,0.9726775956284153,0.974686643164904
+Random Forest Classifier,Validation,0.9900990099009901,0.978494623655914,1.0,0.9891304347826086,0.9998019998019998
+Random Forest Classifier,Test,0.9901477832512315,0.9891304347826086,0.9891304347826086,0.9891304347826086,0.9997062279670974
+Gradient Boosting Classifier,Validation,0.9851485148514851,0.9782608695652174,0.989010989010989,0.9836065573770492,0.9992079992079992
+Gradient Boosting Classifier,Test,0.9950738916256158,0.989247311827957,1.0,0.9945945945945946,0.9999020759890326
+K-Nearest Neighbors Classifier,Validation,0.995049504950495,0.9891304347826086,1.0,0.994535519125683,1.0
+K-Nearest Neighbors Classifier,Test,1.0,1.0,1.0,1.0,1.0
+Support Vector Classifier (SVC),Validation,1.0,1.0,1.0,1.0,1.0
+Support Vector Classifier (SVC),Test,1.0,1.0,1.0,1.0,1.0
+Soft Voting (Best 3),Validation,1.0,1.0,1.0,1.0,1.0
+Average Probability (Best 3),Validation,1.0,1.0,1.0,1.0,1.0
+Soft Voting (Best 3),Test,1.0,1.0,1.0,1.0,1.0
+Average Probability (Best 3),Test,1.0,1.0,1.0,1.0,1.0
+Bayesian Model Averaging,Validation,1.0,1.0,1.0,1.0,1.0
+Bayesian Model Averaging,Test,1.0,1.0,1.0,1.0,1.0
