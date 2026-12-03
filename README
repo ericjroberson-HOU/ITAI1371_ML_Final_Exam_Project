@@ -1,0 +1,53 @@
+# Banknote Classification — ITAI 1371 Final Project
+
+This project compares machine learning models for classifying banknotes as **genuine (0)** or **counterfeit (1)** using four numerical features: variance, skewness, curtosis, and entropy.
+
+**Course:** HCC ITAI 1371 Machine Learning  
+**Dataset:** [Banknotes CSV on Kaggle](https://www.kaggle.com/datasets/abdulqadeer48/banknotes-csv)
+
+## Project workflow
+
+The source dataset contains 1,372 rows. The notebook removes 24 exact duplicates, then splits the remaining 1,348 rows into stratified training (943), validation (202), and test (203) sets. Preprocessing is fitted using training data. The validation set is used for model comparison; the test set is reserved for final evaluation.
+
+Six classifiers are compared:
+
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- Gradient Boosting
+- K-Nearest Neighbors
+- Support Vector Classifier
+
+The project also compares soft voting, averaging probabilities from the best three models, and Bayesian Model Averaging. Accuracy, precision, recall, F1, ROC-AUC, and confusion matrices are reported.
+
+## Results
+
+| Model | Validation accuracy | Test accuracy |
+|---|---:|---:|
+| Logistic Regression | 99.50% | 100.00% |
+| Decision Tree | 98.02% | 97.54% |
+| Random Forest | 99.01% | 99.01% |
+| Gradient Boosting | 98.51% | 99.51% |
+| K-Nearest Neighbors | 99.50% | 100.00% |
+| Support Vector Classifier | 100.00% | 100.00% |
+| Soft Voting (best three) | 100.00% | 100.00% |
+| Average Probability (best three) | 100.00% | 100.00% |
+| Bayesian Model Averaging | 100.00% | 100.00% |
+
+These are results on this dataset's held-out split. A perfect test score does not establish performance on new banknotes collected under different conditions.
+
+## Start here
+
+- [Main project notebook](ITAI1371_Final_Banknote_Classification_27-Nov-2026.ipynb) — data preparation, model training, and evaluation
+- [Source data](banknotes.csv)
+- [Full validation and test metrics](banknote_model_evaluation_all_metrics.csv)
+- [Test confusion matrices](banknote_test_confusion_matrices.png)
+- [Model evaluation workbook](banknote_model_evaluation_tables.xlsx)
+- [Presentation PDF](HCC_ITAI_1371_Banknote_Final_Project_Prezo%2002-Dec-2026.pdf)
+- [Reflection journal PDF](FinalExam_ReflectionJournal_%20FA26_ML_6171_16347%203_ITAI%201371_Final_Exam_Reflection.pdf)
+
+To rerun the analysis, open the main notebook in Google Colab or Jupyter and run its cells in order. The notebook downloads the Kaggle dataset when available and includes a fallback to the repository's `banknotes.csv`.
+
+## Scope
+
+This is a comparison of classification methods using numerical features already extracted from banknote images. It does not classify a photograph uploaded by a user or serve as a production counterfeit detection system.
